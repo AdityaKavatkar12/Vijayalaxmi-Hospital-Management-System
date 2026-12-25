@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+*.log
+.DS_Store
+Thumbs.db
+
+.firebase/
+*.pem
+*service-account*.json

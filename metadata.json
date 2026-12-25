@@ -1,0 +1,6 @@
+{
+  "name": "Vijayalaxmi Hospital Management System",
+  "description": "Full-stack Hospital Management System with PostgreSQL, role-based access control, patient records, doctor approvals, appointment scheduling, consultations, prescription PDFs, manual billing, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
