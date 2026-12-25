@@ -14,3 +14,31 @@ Thumbs.db
 .firebase/
 *.pem
 *service-account*.json
+
+
+# AI Studio internal files
+.aistudio/
+public/assets/aistudio/
+
+# Internal development documents
+CODE_CHANGE_GUIDE.md
+CHANGELOG_SECURITY_PATCH.md
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*service-account*.json
+firebase-adminsdk*.json
+
+# Local database and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+backups/
+exports/
